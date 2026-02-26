@@ -1,0 +1,22 @@
+# Build output
+target/
+
+# Git
+.git/
+.github/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docs
+README.md
+
+# Env files
+.env
+.env.*
